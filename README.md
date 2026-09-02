@@ -1,6 +1,6 @@
-## Hi there 👋
 
-<!--
+
+<!--Full-stack Software Developer (2+ years) with strong frontend expertise in React.js, JavaScript, TypeScript, Redux, HTML5/CSS3 — combined with SAP ABAP development on S/4HANA, including CDS Views, RAP, OData services (SEGW), and SAP BTP ABAP Environment. Hands-on with SAP Fiori/UI5 for building modern, responsive enterprise UIs, using Eclipse ADT for backend development. A rare profile bridging traditional SAP backend skills with modern full-stack/frontend capability — able to deliver complete solutions from database to user interface.
 **shivendrashekharsingh/shivendrashekharsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
