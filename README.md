@@ -1,5 +1,10 @@
 # 👋 Hi, I'm Shivendra Shekhar Singh!
 
+<!-- LinkedIn Button Section -->
+<a https://www.linkedin.com/in/shivendra-shekhar-singh>
+  <img src="https://shields.io" alt="LinkedIn Button">
+</a>
+
 ### 🚀 About Me
 - 💻 I am a *Full-stack Software Developer (2+ years)* with strong frontend expertise.
 - ⚙️ Deeply experienced in *React.js, JavaScript, TypeScript, Redux, and HTML5/CSS3*.
@@ -8,9 +13,16 @@
 - 🤝 A rare profile successfully bridging traditional SAP backend systems with modern full-stack/frontend capabilities to deliver complete solutions from database to user interface.
 
 ### 🛠️ Tech Stack & Skills
-- *Frontend:* React.js, JavaScript, TypeScript, Redux, HTML5, CSS3
-- *SAP Backend & Frameworks:* SAP ABAP, S/4HANA, CDS Views, RAP, OData (SEGW)
-- *Cloud & Environments:* SAP BTP ABAP Environment, Eclipse ADT, SAP Fiori
+<!-- Colorful Tech Icons Section -->
 
+| Category | Tech Stack Badges |
+| :--- | :--- |
+|  Category | Tech Stack Badges |
+| :--- | :--- |
+| *Frontend* | ![React](https://shields.io) ![JavaScript](https://shields.io) ![TypeScript](https://shields.io) ![Redux](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
+| *SAP & Backend* | ![SAP](https://shields.io) ![Node.js](https://shields.io) |
+
+### 📈 GitHub Stats
+![Shivendra's GitHub stats](https://vercel.app)
 ### 📈 GitHub Stats
 ![Shivendra's GitHub stats](https://vercel.app)
