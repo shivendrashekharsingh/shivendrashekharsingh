@@ -35,6 +35,16 @@ Sales and inventory agent designs with Cortex Analyst semantic views, deployment
 
 Responsive GitHub Pages site built with HTML, CSS and SVG. It presents my technical toolkit, project references and solution concepts. [Source](https://github.com/shivendrashekharsingh/shivendrashekharsingh.github.io)
 
+## SAP RAP reference projects
+
+- **[Vendor Invoice Approval](https://github.com/shivendrashekharsingh/sap-vendor-invoice-approval)** — Invoice and PO amount matching, RAP draft templates and workflow design. [Live browser demo](https://shivendrashekharsingh.github.io/sap-vendor-invoice-approval/)
+- **[Dispatch Tracking](https://github.com/shivendrashekharsingh/sap-dispatch-tracking)** — Carrier status mapping, ABAP HTTP example and Integration Suite design. [Live browser demo](https://shivendrashekharsingh.github.io/sap-dispatch-tracking/)
+- **[Customer Complaint Portal](https://github.com/shivendrashekharsingh/sap-customer-complaint-portal)** — Complaint handling, photo metadata and Fiori Elements design. [Live browser demo](https://shivendrashekharsingh.github.io/sap-customer-complaint-portal/)
+- **[Low Stock Alert](https://github.com/shivendrashekharsingh/sap-low-stock-alert)** — Reorder threshold evaluation with Event Mesh and job design notes. [Live browser demo](https://shivendrashekharsingh.github.io/sap-low-stock-alert/)
+- **[Employee Asset Management](https://github.com/shivendrashekharsingh/sap-employee-asset-management)** — Asset issue and return, RAP composition, value help and ABAP Unit examples. [Live browser demo](https://shivendrashekharsingh.github.io/sap-employee-asset-management/)
+
+The demos simulate business rules in the browser. ABAP sources are reference templates and SAP tenant activation and BTP deployment remain unverified.
+
 ## Technical toolkit
 
 | Area | Technologies |
