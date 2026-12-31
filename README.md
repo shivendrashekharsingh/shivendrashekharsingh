@@ -2,22 +2,38 @@
 
 # Shivendra Shekhar Singh
 
-**Software Engineer | SAP ABAP & BTP | Full Stack Development**
+**Software Engineer · SAP Cloud Development · Data & AI · Full Stack**
 
-Building enterprise applications, cloud integrations and modern web experiences.
+I build enterprise application references, cloud integrations and web tools.
 
 [Portfolio](https://shivendrashekharsingh.github.io/) · [LinkedIn](https://www.linkedin.com/in/shivendra-shekhar-singh) · [YouTube](https://www.youtube.com/@shivendrashekharsingh0606)
 
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
 </div>
 
-## About me
+## Featured projects
 
-I am a software engineer with 2.7 years of experience and a focus on SAP enterprise development and full-stack applications. I am interested in SAP cloud extensions, backend services, integrations and AI-enabled workflows.
+### [SAP Clean Core Travel Approval](https://github.com/shivendrashekharsingh/sap-clean-core-travel-approval)
+
+Reference architecture for travel approvals using ABAP RAP, OData V4 and SAP BTP Cloud Integration. Includes CDS and behavior templates, a Groovy mapping script, an iFlow guide and a locally tested Python simulation.
+
+**Scope:** SAP activation and CPI deployment remain to be verified in a test tenant. [Interview walkthrough](https://github.com/shivendrashekharsingh/sap-clean-core-travel-approval/blob/main/docs/interview.md)
+
+### [Snowflake Cortex Retail Data Agents](https://github.com/shivendrashekharsingh/snowflake-cortex-data-agents)
+
+Sales and inventory agent designs with Cortex Analyst semantic views, deployment SQL templates, synthetic data and a local Python dashboard. The offline demo routes sample questions to SQLite tools.
+
+**Scope:** Local tests pass. Native Cortex deployment remains to be verified in a Snowflake account. [Setup guide](https://github.com/shivendrashekharsingh/snowflake-cortex-data-agents/blob/main/README.md) · [Interview walkthrough](https://github.com/shivendrashekharsingh/snowflake-cortex-data-agents/blob/main/docs/interview.md)
+
+### [Software Engineering Portfolio](https://shivendrashekharsingh.github.io/)
+
+Responsive GitHub Pages site built with HTML, CSS and SVG. It presents my technical toolkit, project references and solution concepts. [Source](https://github.com/shivendrashekharsingh/shivendrashekharsingh.github.io)
 
 ## Technical toolkit
 
@@ -25,35 +41,21 @@ I am a software engineer with 2.7 years of experience and a focus on SAP enterpr
 | --- | --- |
 | SAP development | ABAP, S/4HANA, CDS, RAP, OData, Fiori, SAPUI5, Eclipse ADT |
 | SAP cloud | BTP, CAP / CAPM, Integration Suite, Kyma, SAP CLI |
-| Full stack | JavaScript, TypeScript, React, Next.js, Node.js, MERN |
-| Data and cloud | SQL, MongoDB, SAP HANA, Datasphere, Snowflake, AWS |
-| Automation | SAP AI, agentic AI concepts, n8n, Jira, SAP ALM |
+| Data and AI | SQL, SAP HANA, Datasphere, Snowflake Cortex, Python, AI workflow concepts |
+| Full stack | JavaScript, TypeScript, React, Next.js, Node.js, MERN, MongoDB |
+| Cloud and workflows | AWS, n8n, Jira, SAP ALM |
 | Foundations | C++, DSA, operating systems, networking, system design |
 
-The toolkit includes professional experience and technologies explored through learning projects.
+This toolkit includes professional experience and technologies explored through learning and reference projects.
 
-## Projects and examples
+## More repositories
 
-### [Software engineering portfolio](https://shivendrashekharsingh.github.io/)
-
-A responsive portfolio built with HTML, CSS and SVG and published on GitHub Pages. It presents my SAP and full-stack focus, technical toolkit and solution concepts.
-
-### SAP HANA travel schema starter
-
-A local data-model starter covering customers, agencies, travel and bookings, with relationships and basic date and status checks.
-
-### Solution concepts
-
-These are proposed designs for further development.
-
-| Concept | Workflow |
-| --- | --- |
-| SAP CAP business app | Model entities in CDS, expose an OData service, connect a React interface and plan deployment on BTP. |
-| SAP RAP approval service | Define CDS entities and behavior, implement validation and actions, then expose the service to Fiori Elements. |
-| AI workflow assistant | Classify incoming requests with an LLM, route them for human approval and record results through n8n integrations. |
+- [Mini Microservices App](https://github.com/shivendrashekharsingh/mini-microservices-app)
+- [CHICHU project](https://github.com/shivendrashekharsingh/CLG-agencd-project-namet-backend) · Lead management and dashboard project
+- [Netflix Clone Mini Project](https://github.com/shivendrashekharsingh/Netflix-Clone-Mini-Project) · React learning project
 
 ## Connect
 
-I am interested in SAP BTP, ABAP RAP, enterprise integration, Node.js backend and React full-stack opportunities.
+Interested in SAP BTP and ABAP RAP, data engineering, enterprise integration and full-stack roles.
 
 [Visit my portfolio](https://shivendrashekharsingh.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/shivendra-shekhar-singh)
